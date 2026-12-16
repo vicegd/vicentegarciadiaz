@@ -34,6 +34,7 @@ const icons = {
     <link rel="canonical" href={abs(path)} />
     {langs.map((l) => <link rel="alternate" hreflang={l.code} href={abs(page[l.code][0])} />)}
     <link rel="alternate" hreflang="x-default" href={abs(page.en[0])} />
+    <link rel="alternate" type="text/plain" title="LLMs.txt" href={url('/llms.txt')} />
     <link rel="icon" type="image/png" href={url('/favicon.png')} />
     <link rel="apple-touch-icon" href={url('/apple-touch-icon.png')} />
     <meta property="og:type" content="website" />

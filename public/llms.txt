@@ -1,0 +1,55 @@
+# Vicente García Díaz
+
+> Full Professor of Computer Science (Catedrático de Lenguajes y Sistemas Informáticos) at the University of Oviedo (Spain). Research focuses on trustworthy algorithms and bridging complex AI systems with industrial practice; teaching focuses on algorithm design and analysis, and Internet of Things (IoT) data systems.
+
+## About
+
+- **Name:** Vicente García Díaz (also cited as Vicente García-Díaz)
+- **Position:** Full Professor of Computer Science, [University of Oviedo](https://www.uniovi.es/)
+- **School:** [School of Computer Engineering](https://ingenieriainformatica.uniovi.es/) (Escuela de Ingeniería Informática)
+- **Location:** Science Building, room 196, Calle Federico García Lorca 18, 33007 Oviedo, Spain
+- **Languages:** English, Spanish (Español), Asturian (Asturianu)
+- **Visiting Professor Positions:**
+  - The University of Manchester (United Kingdom)
+  - Escuela Superior Politécnica del Litoral – ESPOL (Ecuador)
+  - Instituto Superior Técnico, Lisboa (Portugal)
+  - National University of Kaohsiung (Taiwan)
+  - Universidad Distrital Francisco José de Caldas (Colombia)
+  - Universidad Autónoma de Santo Domingo – UASD (Dominican Republic)
+
+## Website Pages
+
+- [About (English)](https://vicentegarciadiaz.com/): Main biography and visiting positions
+- [Research (English)](https://vicentegarciadiaz.com/research/): Academic profiles and research initiatives
+- [Teaching (English)](https://vicentegarciadiaz.com/teaching/): University courses and open educational resources
+- [Contact (English)](https://vicentegarciadiaz.com/contact/): Office address, contact form, and map
+- [Sobre mí (Español)](https://vicentegarciadiaz.com/es/acerca/): Biografía principal en español
+- [Investigación (Español)](https://vicentegarciadiaz.com/es/investigacion/): Perfiles académicos e investigación
+- [Docencia (Español)](https://vicentegarciadiaz.com/es/docencia/): Asignaturas y recursos de apoyo
+- [Contacto (Español)](https://vicentegarciadiaz.com/es/contacto/): Despacho, formulario y mapa
+- [Sobre min (Asturianu)](https://vicentegarciadiaz.com/ast/): Biografía principal n'asturianu
+- [Investigación (Asturianu)](https://vicentegarciadiaz.com/ast/investigacion/): Perfiles académicos y llabor investigadora
+- [Docencia (Asturianu)](https://vicentegarciadiaz.com/ast/docencia/): Asignatures y recursos dixitales
+- [Contautu (Asturianu)](https://vicentegarciadiaz.com/ast/contautu/): Despachu, formulariu y mapa
+
+## Research & Academic Profiles
+
+- [Trustworthy Algorithms](https://trustworthy-algorithms.com/): Research and outreach space on trustworthy algorithms managed by Vicente García Díaz
+- [ORCID](https://orcid.org/0000-0003-2037-8548): `0000-0003-2037-8548`
+- [Google Scholar](https://scholar.google.com/citations?user=RBNrJrkAAAAJ&hl=en): Publications and citations
+- [Scopus](https://www.scopus.com/authid/detail.uri?authorId=26421130900): Author ID `26421130900`
+- [DBLP](https://dblp.uni-trier.de/pers/g/Garc=iacute=a=D=iacute=az:Vicente.html): Computer science bibliography
+
+## Teaching & Educational Resources
+
+- [Algorithmics](https://www.uniovi.es/en/estudia/grados/ingenieria/informaticasoftware/-/fof/asignatura/GIISOF01-2-010): Taught in the [Bachelor’s Degree in Computer Science – Software Engineering](https://www.uniovi.es/en/estudia/grados/ingenieria/informaticasoftware) and the [Double Bachelor’s Degree in Computer Science – Software Engineering and Mathematics](https://www.uniovi.es/en/estudia/grados/ingenieria/informaticamatematicas)
+- [Management, analysis and visualization of IoT systems’ data](https://www.uniovi.es/estudia/masteres/ingenieriayarquitectura/web/-/fof/asignatura/MUINGWEB-1-009): Taught in the [Master in Web Engineering](https://miw.uniovi.es/)
+- [Algorithms Course](https://algorithmscourse.com/): Main hub organizing digital teaching resources for Algorithmics
+- [Learn Algorithms](https://learnalgorithms.dev/): Theoretical and practical explanations of algorithm design techniques
+- [Algorithms Repository](https://vicegd.github.io/algorithms/): Java implementations of course algorithms
+
+## Social & Developer Profiles
+
+- [GitHub](https://github.com/vicegd)
+- [LinkedIn](https://www.linkedin.com/in/vicegd/)
+- [X](https://x.com/vicegd)
