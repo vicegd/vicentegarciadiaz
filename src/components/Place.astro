@@ -1,0 +1,21 @@
+---
+import { url } from '../site.mjs';
+const { lang } = Astro.props;
+const es = lang === 'es';
+const photos = [
+  ['eii', es ? 'Escuela de Ingeniería Informática' : 'School of Computer Engineering', 690, 273],
+  ['ciencias', es ? 'Facultad de Ciencias' : 'Faculty of Sciences', 721, 454],
+  ['historico', es ? 'Edificio Histórico' : 'Historic Building', 624, 385],
+];
+const q = encodeURIComponent('Federico García Lorca 18, Oviedo, Spain');
+---
+<iframe
+  class="map"
+  title={es ? 'Mapa de la Facultad de Ciencias en Oviedo' : 'Map of the Science Building in Oviedo'}
+  src={`https://www.google.com/maps?q=${q}&output=embed&hl=${lang}&z=12`}
+  loading="lazy"></iframe>
+<div class="photos">
+  {photos.map(([file, name, w, h]) => (
+    <img src={url(`/img/${file}.webp`)} alt={name} title={name} width={w} height={h} loading="lazy" />
+  ))}
+</div>

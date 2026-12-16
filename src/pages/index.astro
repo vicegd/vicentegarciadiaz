@@ -1,0 +1,20 @@
+---
+import Base from '../layouts/Base.astro';
+import Visits from '../components/Visits.astro';
+import { url } from '../site.mjs';
+---
+<Base id="about" lang="en" description="Vicente García Díaz, Full Professor of Computer Science at the University of Oviedo. Algorithms, Internet of Things and trustworthy algorithms.">
+  {/* Como en la web anterior: quien entra por primera vez con el navegador en español va a la versión en español. */}
+  <script is:inline slot="head" define:vars={{ es: url('/es/acerca/') }}>
+    if (/^es\b/i.test(navigator.language) && !document.referrer.startsWith(location.origin + '/') && !location.hash) location.replace(es);
+  </script>
+  <div class="intro">
+    <h2>Hi, I’m Vicente</h2>
+    <img class="portrait" src={url('/img/vicente.webp')} alt="Vicente García Díaz" width="512" height="512" />
+    <div>
+      <p>I am Vicente García Díaz, a Full Professor of Computer Science at the <a href="http://www.uniovi.es/en/inicio">University of Oviedo</a> (Spain). My teaching focuses on the design and analysis of <strong>algorithms</strong> and the management, analysis, and visualization of data proceeding from the <strong>Internet of Things</strong>. Currently, my research is centered on <strong>trustworthy algorithms</strong>, bridging the gap between complex AI systems and industrial practice.</p>
+      <p>I am based at the <a href="https://ingenieriainformatica.uniovi.es/">School of Computer Engineering</a> (<a href="http://www.uniovi.es/en/inicio">University of Oviedo</a>). However, beyond my primary institution, I have held several visiting professor positions at universities and research centers worldwide:</p>
+    </div>
+  </div>
+  <Visits />
+</Base>

@@ -1,0 +1,16 @@
+---
+import { url } from '../site.mjs';
+const visits = [
+  ['manchester', 'The University of Manchester', 600, 274],
+  ['espol', 'Escuela Superior Politécnica del Litoral (ESPOL)', 600, 300],
+  ['ist', 'Instituto Superior Técnico, Lisboa', 600, 264],
+  ['nuk', 'National University of Kaohsiung', 600, 103],
+  ['distrital', 'Universidad Distrital Francisco José de Caldas', 477, 170],
+  ['uasd', 'Universidad Autónoma de Santo Domingo', 304, 166],
+];
+---
+<div class="visits">
+  {visits.map(([file, name, w, h]) => (
+    <img src={url(`/img/${file}.webp`)} alt={name} title={name} width={w} height={h} loading="lazy" />
+  ))}
+</div>

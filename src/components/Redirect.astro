@@ -1,0 +1,11 @@
+---
+// Redirección para direcciones de la web antigua que ya no tienen página propia.
+import { url } from '../site.mjs';
+const { to } = Astro.props;
+---
+<!doctype html>
+<meta charset="utf-8" />
+<title>Vicente García Díaz</title>
+<link rel="canonical" href={new URL(to, Astro.site).href} />
+<meta http-equiv="refresh" content={`0;url=${url(to)}`} />
+<a href={url(to)}>Vicente García Díaz</a>

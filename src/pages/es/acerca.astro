@@ -1,0 +1,16 @@
+---
+import Base from '../../layouts/Base.astro';
+import Visits from '../../components/Visits.astro';
+import { url } from '../../site.mjs';
+---
+<Base id="about" lang="es" description="Vicente García Díaz, Catedrático de Lenguajes y Sistemas Informáticos en la Universidad de Oviedo. Algoritmos, Internet de las Cosas y algoritmia confiable.">
+  <div class="intro">
+    <h2>Hola, soy Vicente</h2>
+    <img class="portrait" src={url('/img/vicente.webp')} alt="Vicente García Díaz" width="512" height="512" />
+    <div>
+      <p>Soy Vicente García Díaz, Catedrático de Lenguajes y Sistemas Informáticos en la <a href="https://www.uniovi.es/">Universidad de Oviedo</a> (España). Mi docencia se centra en el diseño y análisis de <strong>algoritmos</strong>, así como en la gestión, análisis y visualización de datos procedentes del <strong>Internet de las Cosas</strong>. Actualmente, mi investigación se centra en la <strong>algoritmia confiable</strong>, tendiendo un puente entre los sistemas complejos de IA y la práctica industrial.</p>
+      <p>Desarrollo mi actividad principal en la <a href="https://ingenieriainformatica.uniovi.es/">Escuela de Ingeniería Informática</a> (<a href="https://www.uniovi.es/">Universidad de Oviedo</a>). Sin embargo, más allá de mi institución de origen, he participado como profesor visitante en universidades y centros de investigación de otras partes del mundo:</p>
+    </div>
+  </div>
+  <Visits />
+</Base>
