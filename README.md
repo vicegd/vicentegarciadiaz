@@ -28,4 +28,4 @@ npm run dev
 
 Hecha con [Astro](https://astro.build). El formulario de contacto usa [Web3Forms](https://web3forms.com).
 
-© Vicente García Díaz
+© Vicente García Díaz. Todos los derechos reservados ([detalles](LICENSE)).
