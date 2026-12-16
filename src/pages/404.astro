@@ -3,10 +3,23 @@ import { url } from '../site.mjs';
 ---
 <!doctype html>
 <html lang="en">
-  <head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta name="robots" content="noindex" /><title>404 – Vicente García Díaz</title></head>
-  <body style="font: 18px/1.7 sans-serif; margin: 15vh auto; max-width: 30em; padding: 0 1em; color: #404040">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>404 – Vicente García Díaz</title>
+    <link rel="icon" type="image/png" href={url('/favicon.png')} />
+    <style>
+      body { font: 18px/1.7 "Source Sans Pro", "Segoe UI", Roboto, sans-serif; margin: 12vh auto; max-width: 30em; padding: 0 1.2em; color: #404040; }
+      h1 { margin: 0 0 .4em; color: #1f6f92; font-size: 2.4em; line-height: 1.1; }
+      a { color: #0b6fa4; text-decoration: none; }
+      a:hover { text-decoration: underline; }
+    </style>
+  </head>
+  <body>
     <h1>404</h1>
     <p>Page not found. <a href={url('/')}>Go to the home page</a>.</p>
     <p lang="es">Página no encontrada. <a href={url('/es/acerca/')}>Ir a la portada</a>.</p>
+    <p lang="ast">Páxina non atopada. <a href={url('/ast/')}>Dir a la portada</a>.</p>
   </body>
 </html>
