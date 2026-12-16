@@ -4,9 +4,14 @@ import Visits from '../components/Visits.astro';
 import { url } from '../site.mjs';
 ---
 <Base id="about" lang="en" description="Vicente García Díaz, Full Professor of Computer Science at the University of Oviedo. Algorithms, Internet of Things and trustworthy algorithms.">
-  {/* Como en la web anterior: quien entra por primera vez con el navegador en español va a la versión en español. */}
-  <script is:inline slot="head" define:vars={{ es: url('/es/acerca/') }}>
-    if (/^es\b/i.test(navigator.language) && !document.referrer.startsWith(location.origin + '/') && !location.hash) location.replace(es);
+  {/* Al entrar desde fuera, lleva al último idioma elegido o, si no hay, al del navegador. */}
+  <script is:inline slot="head" define:vars={{ to: { es: url('/es/acerca/'), ast: url('/ast/') } }}>
+    if (!document.referrer.startsWith(location.origin + '/')) {
+      let lang;
+      try { lang = localStorage.getItem('lang'); } catch {}
+      lang = lang || navigator.language.split('-')[0].toLowerCase();
+      if (to[lang]) location.replace(to[lang]);
+    }
   </script>
   <div class="intro">
     <h2>Hi, I’m Vicente</h2>

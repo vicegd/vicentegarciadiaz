@@ -1,21 +1,23 @@
 ---
-import { url } from '../site.mjs';
+import Form from './Form.astro';
+import { formKey, texts, url } from '../site.mjs';
 const { lang } = Astro.props;
-const es = lang === 'es';
-const photos = [
-  ['eii', es ? 'Escuela de Ingeniería Informática' : 'School of Computer Engineering', 690, 273],
-  ['ciencias', es ? 'Facultad de Ciencias' : 'Faculty of Sciences', 721, 454],
-  ['historico', es ? 'Edificio Histórico' : 'Historic Building', 624, 385],
-];
-const q = encodeURIComponent('Federico García Lorca 18, Oviedo, Spain');
+const t = texts[lang];
+const photos = [['eii', 690, 273], ['ciencias', 721, 454], ['historico', 624, 385]];
+// Google Maps no tiene interfaz en asturiano.
+const query = new URLSearchParams({
+  q: 'Facultad de Ciencias, Universidad de Oviedo, Calle Federico García Lorca 18, Oviedo',
+  output: 'embed',
+  hl: lang === 'ast' ? 'es' : lang,
+  z: '15',
+});
 ---
-<iframe
-  class="map"
-  title={es ? 'Mapa de la Facultad de Ciencias en Oviedo' : 'Map of the Science Building in Oviedo'}
-  src={`https://www.google.com/maps?q=${q}&output=embed&hl=${lang}&z=12`}
-  loading="lazy"></iframe>
+<div class:list={['reach', { 'with-form': formKey }]}>
+  {formKey && <Form lang={lang} />}
+  <iframe class="map" title={t.map} src={`https://www.google.com/maps?${query}`} loading="lazy"></iframe>
+</div>
 <div class="photos">
-  {photos.map(([file, name, w, h]) => (
-    <img src={url(`/img/${file}.webp`)} alt={name} title={name} width={w} height={h} loading="lazy" />
+  {photos.map(([file, w, h], i) => (
+    <img src={url(`/img/${file}.webp`)} alt={t.photos[i]} title={t.photos[i]} width={w} height={h} loading="lazy" />
   ))}
 </div>

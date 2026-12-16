@@ -1,8 +1,8 @@
-import { pages } from '../site.mjs';
+import { langs, pages } from '../site.mjs';
 
 export const GET = ({ site }) => {
   const urls = pages
-    .flatMap((p) => [p.en[0], p.es[0]])
+    .flatMap((p) => langs.map((l) => p[l.code][0]))
     .map((path) => `<url><loc>${new URL(path, site).href}</loc></url>`)
     .join('');
   return new Response(

@@ -1,0 +1,16 @@
+---
+import Base from '../../layouts/Base.astro';
+import Visits from '../../components/Visits.astro';
+import { url } from '../../site.mjs';
+---
+<Base id="about" lang="ast" description="Vicente García Díaz, Catedráticu de Llinguaxes y Sistemes Informáticos na Universidá d’Uviéu. Algoritmos, Internet de les Coses y algoritmia confiable.">
+  <div class="intro">
+    <h2>Hola, soi Vicente</h2>
+    <img class="portrait" src={url('/img/vicente.webp')} alt="Vicente García Díaz" width="512" height="512" />
+    <div>
+      <p>Soi Vicente García Díaz, Catedráticu de Llinguaxes y Sistemes Informáticos na <a href="https://www.uniovi.es/">Universidá d’Uviéu</a> (España). La mio docencia céntrase nel diseñu y l’analís d’<strong>algoritmos</strong>, y tamién na xestión, l’analís y la visualización de datos que vienen de la <strong>Internet de les Coses</strong>. Anguaño, la mio investigación céntrase na <strong>algoritmia confiable</strong>, tendiendo una ponte ente los sistemes complexos d’IA y la práutica industrial.</p>
+      <p>Desendolco la mio actividá principal na <a href="https://ingenieriainformatica.uniovi.es/">Escuela d’Inxeniería Informática</a> (<a href="https://www.uniovi.es/">Universidá d’Uviéu</a>). Sicasí, más allá de la mio institución d’orixe, participé como profesor visitante n’universidaes y centros d’investigación d’otres partes del mundu:</p>
+    </div>
+  </div>
+  <Visits />
+</Base>

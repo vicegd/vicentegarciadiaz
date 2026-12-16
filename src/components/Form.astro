@@ -1,0 +1,43 @@
+---
+import { formKey, texts } from '../site.mjs';
+const t = texts[Astro.props.lang].form;
+---
+<form class="contact" action="https://api.web3forms.com/submit" method="POST" data-sending={t.sending} data-ok={t.ok} data-error={t.error}>
+  <input type="hidden" name="access_key" value={formKey} />
+  <input type="hidden" name="from_name" value="vicentegarciadiaz.com" />
+  <input type="checkbox" name="botcheck" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true" />
+  <label>{t.name}<input type="text" name="name" autocomplete="name" required /></label>
+  <label>{t.email}<input type="email" name="email" autocomplete="email" required /></label>
+  <label>{t.subject}<input type="text" name="subject" required /></label>
+  <label>{t.message}<textarea name="message" rows="7" required></textarea></label>
+  <button type="submit">{t.send}</button>
+  <p class="status" role="status"></p>
+  <p class="note">{t.note} <a href="https://web3forms.com/">Web3Forms</a>.</p>
+</form>
+<script>
+  const form = document.querySelector<HTMLFormElement>('form.contact')!;
+  const button = form.querySelector('button')!;
+  const status = form.querySelector<HTMLElement>('.status')!;
+  const label = button.textContent;
+
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    button.disabled = true;
+    button.textContent = form.dataset.sending!;
+    status.textContent = '';
+    let sent = false;
+    try {
+      const response = await fetch(form.action, {
+        method: 'POST',
+        headers: { Accept: 'application/json' },
+        body: new FormData(form),
+      });
+      sent = response.ok && (await response.json()).success;
+    } catch {}
+    if (sent) form.reset();
+    status.dataset.state = sent ? 'ok' : 'error';
+    status.textContent = sent ? form.dataset.ok! : form.dataset.error!;
+    button.disabled = false;
+    button.textContent = label;
+  });
+</script>
