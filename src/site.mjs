@@ -33,12 +33,6 @@ export const texts = {
     profiles: 'Academic and social profiles',
     map: 'Map of the Science Building in Oviedo',
     photos: ['School of Computer Engineering', 'Faculty of Sciences', 'Historic Building'],
-    highlightsTitle: 'Quick links',
-    highlights: [
-      { title: 'Trustworthy Algorithms', desc: 'Research and outreach on trustworthy algorithms.', href: 'https://trustworthy-algorithms.com/' },
-      { title: 'Algorithms Course', desc: 'Teaching hub, notes and Java implementations.', href: 'https://algorithmscourse.com/' },
-      { title: 'Contact', desc: 'Science Building, room 196 · Send a message.', href: '/contact/', internal: true },
-    ],
     form: {
       name: 'Your name', email: 'Your email', subject: 'Subject', message: 'Your message',
       send: 'Send', sending: 'Sending…',
@@ -55,12 +49,6 @@ export const texts = {
     profiles: 'Perfiles académicos y redes',
     map: 'Mapa de la Facultad de Ciencias en Oviedo',
     photos: ['Escuela de Ingeniería Informática', 'Facultad de Ciencias', 'Edificio Histórico'],
-    highlightsTitle: 'Accesos rápidos',
-    highlights: [
-      { title: 'Trustworthy Algorithms', desc: 'Investigación y divulgación sobre algoritmia confiable.', href: 'https://trustworthy-algorithms.com/' },
-      { title: 'Algorithms Course', desc: 'Plataforma, apuntes e implementaciones de Algoritmia.', href: 'https://algorithmscourse.com/' },
-      { title: 'Contacto', desc: 'Facultad de Ciencias, despacho 196 · Enviar mensaje.', href: '/es/contacto/', internal: true },
-    ],
     form: {
       name: 'Tu nombre', email: 'Tu correo electrónico', subject: 'Asunto', message: 'Tu mensaje',
       send: 'Enviar', sending: 'Enviando…',
@@ -77,12 +65,6 @@ export const texts = {
     profiles: 'Perfiles académicos y redes',
     map: 'Mapa de la Facultá de Ciencies n’Uviéu',
     photos: ['Escuela d’Inxeniería Informática', 'Facultá de Ciencies', 'Edificiu Históricu'],
-    highlightsTitle: 'Accesos rápidos',
-    highlights: [
-      { title: 'Trustworthy Algorithms', desc: 'Investigación y divulgación sobre l’algoritmia confiable.', href: 'https://trustworthy-algorithms.com/' },
-      { title: 'Algorithms Course', desc: 'Plataforma, apuntes ya implementaciones d’Algoritmia.', href: 'https://algorithmscourse.com/' },
-      { title: 'Contautu', desc: 'Facultá de Ciencies, despachu 196 · Unviar mensaxe.', href: '/ast/contautu/', internal: true },
-    ],
     form: {
       name: 'El to nome', email: 'El to corréu electrónicu', subject: 'Asuntu', message: 'El to mensaxe',
       send: 'Unviar', sending: 'Unviando…',
