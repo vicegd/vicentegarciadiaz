@@ -4,7 +4,7 @@ import '@fontsource/source-sans-pro/600.css';
 import '@fontsource/source-sans-pro/700.css';
 import '@fontsource/roboto-condensed/400.css';
 import '../styles/site.css';
-import { langs, pages, texts, url } from '../site.mjs';
+import { langs, pages, profileData, texts, url } from '../site.mjs';
 
 // En las páginas .md los datos llegan en "frontmatter"; en las .astro, directos.
 const { id, lang, description } = Astro.props.frontmatter ?? Astro.props;
@@ -32,6 +32,7 @@ const abs = (p) => new URL(p, Astro.site).href;
     <meta property="og:description" content={description} />
     <meta property="og:url" content={abs(path)} />
     <meta property="og:image" content={abs('/apple-touch-icon.png')} />
+    {id === 'about' && <script is:inline type="application/ld+json" set:html={JSON.stringify(profileData(lang, abs))} />}
     <slot name="head" />
   </head>
   <body>

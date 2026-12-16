@@ -64,5 +64,50 @@ export const texts = {
   },
 };
 
+// Datos estructurados (schema.org) para que los buscadores relacionen la web
+// con los perfiles académicos. Van en las tres versiones de "Sobre mí".
+const jobTitle = {
+  en: 'Full Professor of Computer Science',
+  es: 'Catedrático de Lenguajes y Sistemas Informáticos',
+  ast: 'Catedráticu de Llinguaxes y Sistemes Informáticos',
+};
+const knowsAbout = {
+  en: ['Trustworthy algorithms', 'Design and analysis of algorithms', 'Artificial intelligence', 'Internet of Things'],
+  es: ['Algoritmia confiable', 'Diseño y análisis de algoritmos', 'Inteligencia artificial', 'Internet de las Cosas'],
+  ast: ['Algoritmia confiable', 'Diseñu y analís d’algoritmos', 'Intelixencia artificial', 'Internet de les Coses'],
+};
+
+export const profileData = (lang, abs) => ({
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  url: abs(pages[0][lang][0]),
+  inLanguage: lang,
+  mainEntity: {
+    '@type': 'Person',
+    '@id': abs('/#vicente'),
+    name: 'Vicente García Díaz',
+    alternateName: 'Vicente García-Díaz',
+    url: abs('/'),
+    image: abs('/img/vicente.webp'),
+    jobTitle: jobTitle[lang],
+    worksFor: {
+      '@type': 'CollegeOrUniversity',
+      name: { en: 'University of Oviedo', es: 'Universidad de Oviedo', ast: 'Universidá d’Uviéu' }[lang],
+      url: 'https://www.uniovi.es/',
+    },
+    knowsAbout: knowsAbout[lang],
+    identifier: { '@type': 'PropertyValue', propertyID: 'ORCID', value: '0000-0003-2037-8548' },
+    sameAs: [
+      'https://orcid.org/0000-0003-2037-8548',
+      'https://scholar.google.com/citations?user=RBNrJrkAAAAJ',
+      'https://www.scopus.com/authid/detail.uri?authorId=26421130900',
+      'https://dblp.uni-trier.de/pers/g/Garc=iacute=a=D=iacute=az:Vicente.html',
+      'https://www.linkedin.com/in/vicegd/',
+      'https://github.com/vicegd',
+      'https://x.com/vicegd',
+    ],
+  },
+});
+
 // Antepone la ruta base a una dirección interna.
 export const url = (path) => import.meta.env.BASE_URL.replace(/\/$/, '') + path;
