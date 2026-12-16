@@ -1,31 +1,31 @@
 # vicentegarciadiaz
 
-Web personal de Vicente García Díaz, catedrático de la Universidad de Oviedo, en inglés, español y asturiano.
+Personal website of Vicente García Díaz, Full Professor at the University of Oviedo, available in English, Spanish, and Asturian.
 
 **[vicentegarciadiaz.com](https://vicentegarciadiaz.com)**
 
-## Editar el contenido
+## Editing content
 
-Cada página tiene un archivo por idioma, dentro de `src/pages/`:
+Each page has one file per language under `src/pages/`:
 
-| | Inglés | Español | Asturiano |
+| | English | Spanish | Asturian |
 | --- | --- | --- | --- |
-| Sobre mí | `index.astro` | `es/acerca.astro` | `ast/index.astro` |
-| Investigación | `research.md` | `es/investigacion.md` | `ast/investigacion.md` |
-| Docencia | `teaching.md` | `es/docencia.md` | `ast/docencia.md` |
-| Contacto | `contact.astro` | `es/contacto.astro` | `ast/contautu.astro` |
+| About | `index.astro` | `es/acerca.astro` | `ast/index.astro` |
+| Research | `research.md` | `es/investigacion.md` | `ast/investigacion.md` |
+| Teaching | `teaching.md` | `es/docencia.md` | `ast/docencia.md` |
+| Contact | `contact.astro` | `es/contacto.astro` | `ast/contautu.astro` |
 
-El menú y los textos del formulario están en `src/site.mjs`; el diseño, en `src/styles/site.css`; las imágenes, en `public/img/`.
+The navigation menu, profiles, structured data, and form labels live in `src/site.mjs`; styles in `src/styles/site.css`; images in `public/img/`.
 
-## Publicar
+## Publishing
 
-Cada `push` a `main` publica la web en GitHub Pages. Para verla antes en local:
+Every push to `main` publishes the site to GitHub Pages. To preview locally:
 
 ```bash
 npm install
 npm run dev
 ```
 
-Hecha con [Astro](https://astro.build). El formulario de contacto usa [Web3Forms](https://web3forms.com).
+Built with [Astro](https://astro.build). The contact form is powered by [Web3Forms](https://web3forms.com).
 
-© Vicente García Díaz. Todos los derechos reservados ([detalles](LICENSE)).
+© Vicente García Díaz. All rights reserved ([details](LICENSE)).
