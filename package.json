@@ -1,7 +1,11 @@
 {
   "name": "vicentegarciadiaz.com",
   "private": true,
+  "description": "Web personal de Vicente García Díaz",
   "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",

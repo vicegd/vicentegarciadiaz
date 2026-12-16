@@ -1,6 +1,6 @@
-// Clave pública de Web3Forms (https://web3forms.com). Sin ella, el formulario
-// de contacto no se muestra. No es secreta: puede estar en el repositorio.
-export const formKey = '';
+// Clave de Web3Forms, el servicio que envía por correo los mensajes del
+// formulario de contacto. Es pública: va en el HTML de la página.
+export const formKey = '592736e9-cb4b-43c0-b7b9-9c65aaa45542';
 
 export const langs = [
   { code: 'en', name: 'English' },

@@ -1,24 +1,31 @@
 # vicentegarciadiaz.com
 
-Web personal de Vicente García Díaz, en inglés, español y asturiano. Hecha con [Astro](https://astro.build) y publicada en GitHub Pages: cada `push` a `main` la despliega.
+Web personal de Vicente García Díaz, catedrático de la Universidad de Oviedo, en inglés, español y asturiano.
 
-## Dónde está cada cosa
+**[vicentegarciadiaz.com](https://vicentegarciadiaz.com)**
 
-| Página | Inglés | Español | Asturiano |
+## Editar el contenido
+
+Cada página tiene un archivo por idioma, dentro de `src/pages/`:
+
+| | Inglés | Español | Asturiano |
 | --- | --- | --- | --- |
-| Sobre mí | `src/pages/index.astro` | `src/pages/es/acerca.astro` | `src/pages/ast/index.astro` |
-| Investigación | `src/pages/research.md` | `src/pages/es/investigacion.md` | `src/pages/ast/investigacion.md` |
-| Docencia | `src/pages/teaching.md` | `src/pages/es/docencia.md` | `src/pages/ast/docencia.md` |
-| Contacto | `src/pages/contact.astro` | `src/pages/es/contacto.astro` | `src/pages/ast/contautu.astro` |
+| Sobre mí | `index.astro` | `es/acerca.astro` | `ast/index.astro` |
+| Investigación | `research.md` | `es/investigacion.md` | `ast/investigacion.md` |
+| Docencia | `teaching.md` | `es/docencia.md` | `ast/docencia.md` |
+| Contacto | `contact.astro` | `es/contacto.astro` | `ast/contautu.astro` |
 
-- Menú y textos comunes: `src/site.mjs`
-- Formulario de contacto: usa [Web3Forms](https://web3forms.com); su clave pública va en `formKey`, en `src/site.mjs`. Sin clave, el formulario no aparece
-- Diseño: `src/styles/site.css`
-- Imágenes: `public/img/`
+El menú y los textos del formulario están en `src/site.mjs`; el diseño, en `src/styles/site.css`; las imágenes, en `public/img/`.
 
-## Verla en local
+## Publicar
+
+Cada `push` a `main` publica la web en GitHub Pages. Para verla antes en local:
 
 ```bash
 npm install
 npm run dev
 ```
+
+Hecha con [Astro](https://astro.build). El formulario de contacto usa [Web3Forms](https://web3forms.com).
+
+© Vicente García Díaz

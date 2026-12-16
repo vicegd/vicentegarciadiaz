@@ -1,6 +1,6 @@
 ---
 import Form from './Form.astro';
-import { formKey, texts, url } from '../site.mjs';
+import { texts, url } from '../site.mjs';
 const { lang } = Astro.props;
 const t = texts[lang];
 const photos = [['eii', 690, 273], ['ciencias', 721, 454], ['historico', 624, 385]];
@@ -12,8 +12,8 @@ const query = new URLSearchParams({
   z: '15',
 });
 ---
-<div class:list={['reach', { 'with-form': formKey }]}>
-  {formKey && <Form lang={lang} />}
+<div class="reach">
+  <Form lang={lang} />
   <iframe class="map" title={t.map} src={`https://www.google.com/maps?${query}`} loading="lazy"></iframe>
 </div>
 <div class="photos">
