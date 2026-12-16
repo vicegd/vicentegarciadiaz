@@ -1,4 +1,4 @@
-# vicentegarciadiaz.com
+# vicentegarciadiaz
 
 Web personal de Vicente García Díaz, catedrático de la Universidad de Oviedo, en inglés, español y asturiano.
 
